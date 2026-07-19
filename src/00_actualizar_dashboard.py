@@ -23,6 +23,7 @@ REPORTS_DIR = BASE_DIR / "outputs" / "reportes"
 SCRIPTS = [
     SRC_DIR / "02_explorar_delitos_tabasco.py",
     SRC_DIR / "03_calcular_homicidio_feminicidio_municipal.py",
+    SRC_DIR / "08_analisis_nacional_entidades.py",
     SRC_DIR / "04_graficas_significativas_tabasco.py",
     SRC_DIR / "05_reporte_excel_tabasco.py",
 ]
@@ -50,6 +51,7 @@ def validar_resultados(ultimo_mes: str) -> None:
         ANALYTIC_DIR / "05_heatmap_municipio_mes_total_amplio.csv",
         ANALYTIC_DIR / "10_tentativas_estatal_mensual.csv",
         ANALYTIC_DIR / "12_promedio_diario_estatal_mensual.csv",
+        ANALYTIC_DIR / "13_nacional_homicidio_doloso_entidad.csv",
     ]
 
     for path in archivos:

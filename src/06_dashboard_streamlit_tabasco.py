@@ -439,6 +439,7 @@ tentativas_estatal = leer_tabla("10_tentativas_estatal_mensual.csv")
 tentativas_municipal = leer_tabla("09_tentativas_municipal_mensual.csv")
 promedio_diario_estatal = leer_tabla("12_promedio_diario_estatal_mensual.csv")
 promedio_diario_municipal = leer_tabla("11_promedio_diario_municipal_mensual.csv")
+nacional_entidades = leer_tabla("13_nacional_homicidio_doloso_entidad.csv")
 
 geojson_tabasco = cargar_geojson_tabasco()
 
@@ -743,6 +744,223 @@ with tab_resumen:
         use_container_width=True,
         hide_index=True,
     )
+
+
+    st.markdown("### Homicidio doloso nacional por entidad federativa")
+
+    nacional_plot = nacional_entidades.copy()
+
+    if nacional_plot.empty:
+        st.info(
+            "No hay tabla nacional disponible. Ejecuta "
+            "`python src/00_actualizar_dashboard.py` para generarla."
+        )
+    else:
+        nacional_plot = nacional_plot.sort_values(
+            "total_homicidio_doloso",
+            ascending=False,
+        ).reset_index(drop=True)
+
+        periodo_nacional = str(nacional_plot["periodo"].iloc[0])
+        total_nacional = nacional_plot["total_nacional"].iloc[0]
+        n_entidades_50 = int(nacional_plot["n_entidades_50"].iloc[0])
+        casos_top_50 = nacional_plot["casos_top_50"].iloc[0]
+        porcentaje_top_50 = nacional_plot["porcentaje_top_50"].iloc[0]
+        promedio_total = nacional_plot["promedio_nacional_total"].iloc[0]
+
+        tabasco_nacional = nacional_plot[
+            nacional_plot["Entidad"].astype(str).eq("Tabasco")
+        ]
+
+        col_nat_1, col_nat_2, col_nat_3, col_nat_4 = st.columns(4)
+
+        col_nat_1.metric(
+            "Total nacional",
+            formatear_numero(total_nacional),
+        )
+
+        col_nat_2.metric(
+            "Entidades que concentran >50%",
+            f"{n_entidades_50}",
+        )
+
+        col_nat_3.metric(
+            "Concentración",
+            f"{porcentaje_top_50:.1f}%",
+            formatear_numero(casos_top_50),
+        )
+
+        if not tabasco_nacional.empty:
+            fila_tabasco = tabasco_nacional.iloc[0]
+            col_nat_4.metric(
+                "Tabasco",
+                formatear_numero(
+                    fila_tabasco["total_homicidio_doloso"]
+                ),
+                f"Posición {int(fila_tabasco['posicion_total'])}",
+            )
+        else:
+            col_nat_4.metric(
+                "Tabasco",
+                "Sin dato",
+            )
+
+        st.caption(
+            f"{periodo_nacional}. "
+            "Las barras sombreadas indican el grupo mínimo de entidades "
+            "que supera el 50% del total nacional. "
+            "Fuente: SESNSP/RNID; población: CONAPO."
+        )
+
+        fig, ax = plt.subplots(figsize=(14, 6))
+
+        colores = [
+            "#6B1236" if bool(valor) else "#B58F2A"
+            for valor in nacional_plot["grupo_50_mas"]
+        ]
+
+        if not tabasco_nacional.empty:
+            indice_tabasco = nacional_plot[
+                nacional_plot["Entidad"].astype(str).eq("Tabasco")
+            ].index[0]
+            colores[indice_tabasco] = "#1B4D4A"
+
+        barras = ax.bar(
+            nacional_plot["Entidad"],
+            nacional_plot["total_homicidio_doloso"],
+            color=colores,
+        )
+
+        ax.axhline(
+            promedio_total,
+            linestyle="--",
+            linewidth=1,
+            color="#B58F2A",
+        )
+
+        ax.text(
+            len(nacional_plot) - 1,
+            promedio_total,
+            f" Prom. nacional: {promedio_total:.2f}",
+            va="bottom",
+            ha="right",
+            fontsize=10,
+            fontweight="bold",
+            color="#8A6D1D",
+        )
+
+        for barra, total, porcentaje in zip(
+            barras,
+            nacional_plot["total_homicidio_doloso"],
+            nacional_plot["porcentaje_nacional"],
+        ):
+            ax.text(
+                barra.get_x() + barra.get_width() / 2,
+                barra.get_height(),
+                f"{porcentaje:.1f}% ({total:.0f})",
+                ha="center",
+                va="bottom",
+                fontsize=8,
+                rotation=90,
+            )
+
+        ax.set_title(
+            f"Homicidio doloso por entidad federativa — {periodo_nacional}"
+        )
+        ax.set_ylabel("Número de víctimas")
+        ax.set_xlabel("")
+        ax.tick_params(axis="x", rotation=90)
+        ax.grid(axis="y", alpha=0.25)
+
+        guardar_figura_streamlit(fig)
+
+        st.markdown(
+            "### Tasa de homicidio doloso por entidad federativa "
+            "por cada 100 mil habitantes"
+        )
+
+        tasa_plot = nacional_entidades.sort_values(
+            "tasa_100k",
+            ascending=False,
+        ).reset_index(drop=True)
+
+        promedio_tasa = tasa_plot["promedio_nacional_tasa"].iloc[0]
+
+        if not tabasco_nacional.empty:
+            fila_tabasco = tabasco_nacional.iloc[0]
+            st.info(
+                "Tabasco registra "
+                f"**{fila_tabasco['total_homicidio_doloso']:.0f}** "
+                "víctimas de homicidio doloso en el periodo, con una tasa "
+                f"de **{fila_tabasco['tasa_100k']:.2f} por cada 100 mil "
+                "habitantes**. "
+                f"Posición nacional por tasa: "
+                f"**{int(fila_tabasco['posicion_tasa'])}**."
+            )
+
+        fig, ax = plt.subplots(figsize=(14, 6))
+
+        colores_tasa = [
+            "#1B4D4A" if entidad == "Tabasco" else "#6B1236"
+            for entidad in tasa_plot["Entidad"]
+        ]
+
+        barras_tasa = ax.bar(
+            tasa_plot["Entidad"],
+            tasa_plot["tasa_100k"],
+            color=colores_tasa,
+        )
+
+        ax.axhline(
+            promedio_tasa,
+            linestyle="--",
+            linewidth=1,
+            color="#B58F2A",
+        )
+
+        ax.text(
+            len(tasa_plot) - 1,
+            promedio_tasa,
+            f" Prom. nacional: {promedio_tasa:.2f}",
+            va="bottom",
+            ha="right",
+            fontsize=10,
+            fontweight="bold",
+            color="#8A6D1D",
+        )
+
+        for barra, tasa in zip(
+            barras_tasa,
+            tasa_plot["tasa_100k"],
+        ):
+            ax.text(
+                barra.get_x() + barra.get_width() / 2,
+                barra.get_height(),
+                f"{tasa:.2f}",
+                ha="center",
+                va="bottom",
+                fontsize=8,
+                rotation=90,
+            )
+
+        ax.set_title(
+            "Tasa de homicidio doloso por entidad federativa "
+            f"— {periodo_nacional}"
+        )
+        ax.set_ylabel("Víctimas por cada 100 mil habitantes")
+        ax.set_xlabel("")
+        ax.tick_params(axis="x", rotation=90)
+        ax.grid(axis="y", alpha=0.25)
+
+        guardar_figura_streamlit(fig)
+
+        if mostrar_tablas:
+            st.markdown("### Tabla nacional por entidad federativa")
+            st.dataframe(
+                nacional_entidades,
+                use_container_width=True,
+                hide_index=True,
+            )
 
     if mostrar_tablas:
         st.markdown("### Ranking filtrado")
