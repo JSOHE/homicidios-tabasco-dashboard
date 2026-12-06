@@ -1,7 +1,13 @@
 ﻿Año,Clave_Ent,Entidad,Mes_num,Mes,homicidio_doloso,homicidio_culposo,feminicidio,total_intencional,total_homicidios_y_feminicidio,dias_mes,promedio_diario_total_homicidios
 2026,27,Tabasco,1,Enero,47,33,0,47,80,31,2.5806451612903225
 2026,27,Tabasco,2,Febrero,51,34,1,52,86,28,3.0714285714285716
-2026,27,Tabasco,3,Marzo,54,47,1,55,102,31,3.2903225806451615
+2026,27,Tabasco,3,Marzo,53,47,1,54,101,31,3.2580645161290325
 2026,27,Tabasco,4,Abril,54,45,2,56,101,30,3.3666666666666667
 2026,27,Tabasco,5,Mayo,62,61,2,64,125,31,4.032258064516129
 2026,27,Tabasco,6,Junio,63,53,3,66,119,30,3.966666666666667
+2026,27,Tabasco,7,Julio,57,34,0,57,91,31,2.935483870967742
+2026,27,Tabasco,8,Agosto,49,38,0,49,87,31,2.806451612903226
+2026,27,Tabasco,9,Septiembre,62,44,1,63,107,30,3.566666666666667
+2026,27,Tabasco,10,Octubre,36,57,3,39,96,31,3.096774193548387
+2026,27,Tabasco,11,Noviembre,0,0,0,0,0,30,0.0
+2026,27,Tabasco,12,Diciembre,0,0,0,0,0,31,0.0

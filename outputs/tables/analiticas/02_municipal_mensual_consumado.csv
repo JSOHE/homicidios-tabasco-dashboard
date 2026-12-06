@@ -5,105 +5,213 @@
 2026,27,Tabasco,27001,Balancán,Abril,4,0,2,1,1,3,30,0.1
 2026,27,Tabasco,27001,Balancán,Mayo,5,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27001,Balancán,Junio,6,1,0,0,1,1,30,0.03333333333333333
+2026,27,Tabasco,27001,Balancán,Julio,7,0,0,0,0,0,31,0.0
+2026,27,Tabasco,27001,Balancán,Agosto,8,0,0,2,2,2,31,0.06451612903225806
+2026,27,Tabasco,27001,Balancán,Septiembre,9,0,0,3,3,3,30,0.1
+2026,27,Tabasco,27001,Balancán,Octubre,10,0,0,0,0,0,31,0.0
+2026,27,Tabasco,27001,Balancán,Noviembre,11,0,0,0,0,0,30,0.0
+2026,27,Tabasco,27001,Balancán,Diciembre,12,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27003,Centla,Enero,1,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27003,Centla,Febrero,2,0,2,0,0,2,28,0.07142857142857142
 2026,27,Tabasco,27003,Centla,Marzo,3,0,6,1,1,7,31,0.22580645161290322
 2026,27,Tabasco,27003,Centla,Abril,4,0,4,0,0,4,30,0.13333333333333333
 2026,27,Tabasco,27003,Centla,Mayo,5,0,3,1,1,4,31,0.12903225806451613
 2026,27,Tabasco,27003,Centla,Junio,6,0,6,0,0,6,30,0.2
+2026,27,Tabasco,27003,Centla,Julio,7,0,1,2,2,3,31,0.0967741935483871
+2026,27,Tabasco,27003,Centla,Agosto,8,0,0,0,0,0,31,0.0
+2026,27,Tabasco,27003,Centla,Septiembre,9,0,1,1,1,2,30,0.06666666666666667
+2026,27,Tabasco,27003,Centla,Octubre,10,0,3,0,0,3,31,0.0967741935483871
+2026,27,Tabasco,27003,Centla,Noviembre,11,0,0,0,0,0,30,0.0
+2026,27,Tabasco,27003,Centla,Diciembre,12,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27004,Centro,Enero,1,0,9,14,14,23,31,0.7419354838709677
 2026,27,Tabasco,27004,Centro,Febrero,2,1,10,18,19,29,28,1.0357142857142858
 2026,27,Tabasco,27004,Centro,Marzo,3,1,13,27,28,41,31,1.3225806451612903
 2026,27,Tabasco,27004,Centro,Abril,4,1,12,22,23,35,30,1.1666666666666667
 2026,27,Tabasco,27004,Centro,Mayo,5,0,24,25,25,49,31,1.5806451612903225
 2026,27,Tabasco,27004,Centro,Junio,6,2,13,24,26,39,30,1.3
+2026,27,Tabasco,27004,Centro,Julio,7,0,9,30,30,39,31,1.2580645161290323
+2026,27,Tabasco,27004,Centro,Agosto,8,0,7,18,18,25,31,0.8064516129032258
+2026,27,Tabasco,27004,Centro,Septiembre,9,0,9,22,22,31,30,1.0333333333333334
+2026,27,Tabasco,27004,Centro,Octubre,10,2,19,10,12,31,31,1.0
+2026,27,Tabasco,27004,Centro,Noviembre,11,0,0,0,0,0,30,0.0
+2026,27,Tabasco,27004,Centro,Diciembre,12,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27005,Comalcalco,Enero,1,0,7,7,7,14,31,0.45161290322580644
 2026,27,Tabasco,27005,Comalcalco,Febrero,2,0,2,1,1,3,28,0.10714285714285714
-2026,27,Tabasco,27005,Comalcalco,Marzo,3,0,1,1,1,2,31,0.06451612903225806
+2026,27,Tabasco,27005,Comalcalco,Marzo,3,0,1,3,3,4,31,0.12903225806451613
 2026,27,Tabasco,27005,Comalcalco,Abril,4,0,1,2,2,3,30,0.1
 2026,27,Tabasco,27005,Comalcalco,Mayo,5,0,5,4,4,9,31,0.2903225806451613
 2026,27,Tabasco,27005,Comalcalco,Junio,6,0,3,6,6,9,30,0.3
+2026,27,Tabasco,27005,Comalcalco,Julio,7,0,2,4,4,6,31,0.1935483870967742
+2026,27,Tabasco,27005,Comalcalco,Agosto,8,0,1,3,3,4,31,0.12903225806451613
+2026,27,Tabasco,27005,Comalcalco,Septiembre,9,0,7,0,0,7,30,0.23333333333333334
+2026,27,Tabasco,27005,Comalcalco,Octubre,10,0,3,3,3,6,31,0.1935483870967742
+2026,27,Tabasco,27005,Comalcalco,Noviembre,11,0,0,0,0,0,30,0.0
+2026,27,Tabasco,27005,Comalcalco,Diciembre,12,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27006,Cunduacán,Enero,1,0,3,7,7,10,31,0.3225806451612903
 2026,27,Tabasco,27006,Cunduacán,Febrero,2,0,5,5,5,10,28,0.35714285714285715
-2026,27,Tabasco,27006,Cunduacán,Marzo,3,0,4,2,2,6,31,0.1935483870967742
+2026,27,Tabasco,27006,Cunduacán,Marzo,3,0,4,1,1,5,31,0.16129032258064516
 2026,27,Tabasco,27006,Cunduacán,Abril,4,0,4,4,4,8,30,0.26666666666666666
 2026,27,Tabasco,27006,Cunduacán,Mayo,5,0,3,2,2,5,31,0.16129032258064516
 2026,27,Tabasco,27006,Cunduacán,Junio,6,0,5,8,8,13,30,0.43333333333333335
+2026,27,Tabasco,27006,Cunduacán,Julio,7,0,4,3,3,7,31,0.22580645161290322
+2026,27,Tabasco,27006,Cunduacán,Agosto,8,0,2,1,1,3,31,0.0967741935483871
+2026,27,Tabasco,27006,Cunduacán,Septiembre,9,0,3,9,9,12,30,0.4
+2026,27,Tabasco,27006,Cunduacán,Octubre,10,0,1,4,4,5,31,0.16129032258064516
+2026,27,Tabasco,27006,Cunduacán,Noviembre,11,0,0,0,0,0,30,0.0
+2026,27,Tabasco,27006,Cunduacán,Diciembre,12,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27002,Cárdenas,Enero,1,0,4,1,1,5,31,0.16129032258064516
 2026,27,Tabasco,27002,Cárdenas,Febrero,2,0,2,4,4,6,28,0.21428571428571427
 2026,27,Tabasco,27002,Cárdenas,Marzo,3,0,8,6,6,14,31,0.45161290322580644
 2026,27,Tabasco,27002,Cárdenas,Abril,4,0,4,2,2,6,30,0.2
 2026,27,Tabasco,27002,Cárdenas,Mayo,5,0,11,4,4,15,31,0.4838709677419355
 2026,27,Tabasco,27002,Cárdenas,Junio,6,0,6,3,3,9,30,0.3
+2026,27,Tabasco,27002,Cárdenas,Julio,7,0,4,5,5,9,31,0.2903225806451613
+2026,27,Tabasco,27002,Cárdenas,Agosto,8,0,5,7,7,12,31,0.3870967741935484
+2026,27,Tabasco,27002,Cárdenas,Septiembre,9,0,4,5,5,9,30,0.3
+2026,27,Tabasco,27002,Cárdenas,Octubre,10,0,11,1,1,12,31,0.3870967741935484
+2026,27,Tabasco,27002,Cárdenas,Noviembre,11,0,0,0,0,0,30,0.0
+2026,27,Tabasco,27002,Cárdenas,Diciembre,12,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27007,Emiliano Zapata,Enero,1,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27007,Emiliano Zapata,Febrero,2,0,0,0,0,0,28,0.0
 2026,27,Tabasco,27007,Emiliano Zapata,Marzo,3,0,1,0,0,1,31,0.03225806451612903
 2026,27,Tabasco,27007,Emiliano Zapata,Abril,4,0,3,1,1,4,30,0.13333333333333333
 2026,27,Tabasco,27007,Emiliano Zapata,Mayo,5,0,0,1,1,1,31,0.03225806451612903
 2026,27,Tabasco,27007,Emiliano Zapata,Junio,6,0,1,0,0,1,30,0.03333333333333333
+2026,27,Tabasco,27007,Emiliano Zapata,Julio,7,0,0,0,0,0,31,0.0
+2026,27,Tabasco,27007,Emiliano Zapata,Agosto,8,0,0,0,0,0,31,0.0
+2026,27,Tabasco,27007,Emiliano Zapata,Septiembre,9,0,0,0,0,0,30,0.0
+2026,27,Tabasco,27007,Emiliano Zapata,Octubre,10,0,0,1,1,1,31,0.03225806451612903
+2026,27,Tabasco,27007,Emiliano Zapata,Noviembre,11,0,0,0,0,0,30,0.0
+2026,27,Tabasco,27007,Emiliano Zapata,Diciembre,12,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27008,Huimanguillo,Enero,1,0,1,9,9,10,31,0.3225806451612903
 2026,27,Tabasco,27008,Huimanguillo,Febrero,2,0,2,3,3,5,28,0.17857142857142858
 2026,27,Tabasco,27008,Huimanguillo,Marzo,3,0,6,7,7,13,31,0.41935483870967744
 2026,27,Tabasco,27008,Huimanguillo,Abril,4,0,5,6,6,11,30,0.36666666666666664
 2026,27,Tabasco,27008,Huimanguillo,Mayo,5,0,4,6,6,10,31,0.3225806451612903
 2026,27,Tabasco,27008,Huimanguillo,Junio,6,0,6,7,7,13,30,0.43333333333333335
+2026,27,Tabasco,27008,Huimanguillo,Julio,7,0,2,4,4,6,31,0.1935483870967742
+2026,27,Tabasco,27008,Huimanguillo,Agosto,8,0,6,5,5,11,31,0.3548387096774194
+2026,27,Tabasco,27008,Huimanguillo,Septiembre,9,0,6,3,3,9,30,0.3
+2026,27,Tabasco,27008,Huimanguillo,Octubre,10,0,8,2,2,10,31,0.3225806451612903
+2026,27,Tabasco,27008,Huimanguillo,Noviembre,11,0,0,0,0,0,30,0.0
+2026,27,Tabasco,27008,Huimanguillo,Diciembre,12,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27009,Jalapa,Enero,1,0,1,1,1,2,31,0.06451612903225806
 2026,27,Tabasco,27009,Jalapa,Febrero,2,0,0,0,0,0,28,0.0
 2026,27,Tabasco,27009,Jalapa,Marzo,3,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27009,Jalapa,Abril,4,0,4,4,4,8,30,0.26666666666666666
 2026,27,Tabasco,27009,Jalapa,Mayo,5,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27009,Jalapa,Junio,6,0,1,1,1,2,30,0.06666666666666667
+2026,27,Tabasco,27009,Jalapa,Julio,7,0,1,0,0,1,31,0.03225806451612903
+2026,27,Tabasco,27009,Jalapa,Agosto,8,0,1,0,0,1,31,0.03225806451612903
+2026,27,Tabasco,27009,Jalapa,Septiembre,9,0,1,0,0,1,30,0.03333333333333333
+2026,27,Tabasco,27009,Jalapa,Octubre,10,0,2,1,1,3,31,0.0967741935483871
+2026,27,Tabasco,27009,Jalapa,Noviembre,11,0,0,0,0,0,30,0.0
+2026,27,Tabasco,27009,Jalapa,Diciembre,12,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27010,Jalpa de Méndez,Enero,1,0,1,2,2,3,31,0.0967741935483871
 2026,27,Tabasco,27010,Jalpa de Méndez,Febrero,2,0,0,7,7,7,28,0.25
-2026,27,Tabasco,27010,Jalpa de Méndez,Marzo,3,0,0,2,2,2,31,0.06451612903225806
+2026,27,Tabasco,27010,Jalpa de Méndez,Marzo,3,0,0,1,1,1,31,0.03225806451612903
 2026,27,Tabasco,27010,Jalpa de Méndez,Abril,4,0,3,5,5,8,30,0.26666666666666666
 2026,27,Tabasco,27010,Jalpa de Méndez,Mayo,5,0,2,5,5,7,31,0.22580645161290322
 2026,27,Tabasco,27010,Jalpa de Méndez,Junio,6,0,4,4,4,8,30,0.26666666666666666
+2026,27,Tabasco,27010,Jalpa de Méndez,Julio,7,0,2,0,0,2,31,0.06451612903225806
+2026,27,Tabasco,27010,Jalpa de Méndez,Agosto,8,0,6,1,1,7,31,0.22580645161290322
+2026,27,Tabasco,27010,Jalpa de Méndez,Septiembre,9,0,0,1,1,1,30,0.03333333333333333
+2026,27,Tabasco,27010,Jalpa de Méndez,Octubre,10,0,1,2,2,3,31,0.0967741935483871
+2026,27,Tabasco,27010,Jalpa de Méndez,Noviembre,11,0,0,0,0,0,30,0.0
+2026,27,Tabasco,27010,Jalpa de Méndez,Diciembre,12,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27011,Jonuta,Enero,1,0,1,0,0,1,31,0.03225806451612903
 2026,27,Tabasco,27011,Jonuta,Febrero,2,0,0,0,0,0,28,0.0
 2026,27,Tabasco,27011,Jonuta,Marzo,3,0,1,0,0,1,31,0.03225806451612903
 2026,27,Tabasco,27011,Jonuta,Abril,4,0,0,0,0,0,30,0.0
 2026,27,Tabasco,27011,Jonuta,Mayo,5,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27011,Jonuta,Junio,6,0,1,2,2,3,30,0.1
+2026,27,Tabasco,27011,Jonuta,Julio,7,0,0,1,1,1,31,0.03225806451612903
+2026,27,Tabasco,27011,Jonuta,Agosto,8,0,0,1,1,1,31,0.03225806451612903
+2026,27,Tabasco,27011,Jonuta,Septiembre,9,0,1,2,2,3,30,0.1
+2026,27,Tabasco,27011,Jonuta,Octubre,10,0,0,0,0,0,31,0.0
+2026,27,Tabasco,27011,Jonuta,Noviembre,11,0,0,0,0,0,30,0.0
+2026,27,Tabasco,27011,Jonuta,Diciembre,12,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27012,Macuspana,Enero,1,0,0,2,2,2,31,0.06451612903225806
 2026,27,Tabasco,27012,Macuspana,Febrero,2,0,5,0,0,5,28,0.17857142857142858
 2026,27,Tabasco,27012,Macuspana,Marzo,3,0,4,4,4,8,31,0.25806451612903225
 2026,27,Tabasco,27012,Macuspana,Abril,4,0,2,0,0,2,30,0.06666666666666667
 2026,27,Tabasco,27012,Macuspana,Mayo,5,0,2,0,0,2,31,0.06451612903225806
 2026,27,Tabasco,27012,Macuspana,Junio,6,0,0,0,0,0,30,0.0
+2026,27,Tabasco,27012,Macuspana,Julio,7,0,3,2,2,5,31,0.16129032258064516
+2026,27,Tabasco,27012,Macuspana,Agosto,8,0,0,1,1,1,31,0.03225806451612903
+2026,27,Tabasco,27012,Macuspana,Septiembre,9,0,6,5,5,11,30,0.36666666666666664
+2026,27,Tabasco,27012,Macuspana,Octubre,10,0,1,3,3,4,31,0.12903225806451613
+2026,27,Tabasco,27012,Macuspana,Noviembre,11,0,0,0,0,0,30,0.0
+2026,27,Tabasco,27012,Macuspana,Diciembre,12,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27013,Nacajuca,Enero,1,0,4,2,2,6,31,0.1935483870967742
 2026,27,Tabasco,27013,Nacajuca,Febrero,2,0,4,8,8,12,28,0.42857142857142855
 2026,27,Tabasco,27013,Nacajuca,Marzo,3,0,0,2,2,2,31,0.06451612903225806
 2026,27,Tabasco,27013,Nacajuca,Abril,4,0,0,2,2,2,30,0.06666666666666667
 2026,27,Tabasco,27013,Nacajuca,Mayo,5,1,2,3,4,6,31,0.1935483870967742
 2026,27,Tabasco,27013,Nacajuca,Junio,6,0,3,5,5,8,30,0.26666666666666666
+2026,27,Tabasco,27013,Nacajuca,Julio,7,0,3,0,0,3,31,0.0967741935483871
+2026,27,Tabasco,27013,Nacajuca,Agosto,8,0,0,8,8,8,31,0.25806451612903225
+2026,27,Tabasco,27013,Nacajuca,Septiembre,9,0,1,5,5,6,30,0.2
+2026,27,Tabasco,27013,Nacajuca,Octubre,10,1,1,4,5,6,31,0.1935483870967742
+2026,27,Tabasco,27013,Nacajuca,Noviembre,11,0,0,0,0,0,30,0.0
+2026,27,Tabasco,27013,Nacajuca,Diciembre,12,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27999,No especificado,Enero,1,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27999,No especificado,Febrero,2,0,0,0,0,0,28,0.0
 2026,27,Tabasco,27999,No especificado,Marzo,3,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27999,No especificado,Abril,4,0,0,0,0,0,30,0.0
 2026,27,Tabasco,27999,No especificado,Mayo,5,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27999,No especificado,Junio,6,0,0,0,0,0,30,0.0
+2026,27,Tabasco,27999,No especificado,Julio,7,0,0,0,0,0,31,0.0
+2026,27,Tabasco,27999,No especificado,Agosto,8,0,0,0,0,0,31,0.0
+2026,27,Tabasco,27999,No especificado,Septiembre,9,0,0,0,0,0,30,0.0
+2026,27,Tabasco,27999,No especificado,Octubre,10,0,0,0,0,0,31,0.0
+2026,27,Tabasco,27999,No especificado,Noviembre,11,0,0,0,0,0,30,0.0
+2026,27,Tabasco,27999,No especificado,Diciembre,12,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27014,Paraíso,Enero,1,0,1,0,0,1,31,0.03225806451612903
 2026,27,Tabasco,27014,Paraíso,Febrero,2,0,0,2,2,2,28,0.07142857142857142
 2026,27,Tabasco,27014,Paraíso,Marzo,3,0,1,0,0,1,31,0.03225806451612903
 2026,27,Tabasco,27014,Paraíso,Abril,4,0,1,2,2,3,30,0.1
 2026,27,Tabasco,27014,Paraíso,Mayo,5,0,3,4,4,7,31,0.22580645161290322
 2026,27,Tabasco,27014,Paraíso,Junio,6,0,2,2,2,4,30,0.13333333333333333
+2026,27,Tabasco,27014,Paraíso,Julio,7,0,1,2,2,3,31,0.0967741935483871
+2026,27,Tabasco,27014,Paraíso,Agosto,8,0,2,1,1,3,31,0.0967741935483871
+2026,27,Tabasco,27014,Paraíso,Septiembre,9,1,2,1,2,4,30,0.13333333333333333
+2026,27,Tabasco,27014,Paraíso,Octubre,10,0,5,0,0,5,31,0.16129032258064516
+2026,27,Tabasco,27014,Paraíso,Noviembre,11,0,0,0,0,0,30,0.0
+2026,27,Tabasco,27014,Paraíso,Diciembre,12,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27015,Tacotalpa,Enero,1,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27015,Tacotalpa,Febrero,2,0,0,0,0,0,28,0.0
 2026,27,Tabasco,27015,Tacotalpa,Marzo,3,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27015,Tacotalpa,Abril,4,0,0,0,0,0,30,0.0
 2026,27,Tabasco,27015,Tacotalpa,Mayo,5,0,0,1,1,1,31,0.03225806451612903
 2026,27,Tabasco,27015,Tacotalpa,Junio,6,0,0,0,0,0,30,0.0
+2026,27,Tabasco,27015,Tacotalpa,Julio,7,0,0,0,0,0,31,0.0
+2026,27,Tabasco,27015,Tacotalpa,Agosto,8,0,0,0,0,0,31,0.0
+2026,27,Tabasco,27015,Tacotalpa,Septiembre,9,0,1,0,0,1,30,0.03333333333333333
+2026,27,Tabasco,27015,Tacotalpa,Octubre,10,0,0,0,0,0,31,0.0
+2026,27,Tabasco,27015,Tacotalpa,Noviembre,11,0,0,0,0,0,30,0.0
+2026,27,Tabasco,27015,Tacotalpa,Diciembre,12,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27016,Teapa,Enero,1,0,1,2,2,3,31,0.0967741935483871
 2026,27,Tabasco,27016,Teapa,Febrero,2,0,1,2,2,3,28,0.10714285714285714
-2026,27,Tabasco,27016,Teapa,Marzo,3,0,1,1,1,2,31,0.06451612903225806
+2026,27,Tabasco,27016,Teapa,Marzo,3,0,1,0,0,1,31,0.03225806451612903
 2026,27,Tabasco,27016,Teapa,Abril,4,1,0,1,2,2,30,0.06666666666666667
 2026,27,Tabasco,27016,Teapa,Mayo,5,1,1,2,3,4,31,0.12903225806451613
 2026,27,Tabasco,27016,Teapa,Junio,6,0,0,0,0,0,30,0.0
+2026,27,Tabasco,27016,Teapa,Julio,7,0,2,3,3,5,31,0.16129032258064516
+2026,27,Tabasco,27016,Teapa,Agosto,8,0,7,0,0,7,31,0.22580645161290322
+2026,27,Tabasco,27016,Teapa,Septiembre,9,0,1,3,3,4,30,0.13333333333333333
+2026,27,Tabasco,27016,Teapa,Octubre,10,0,2,5,5,7,31,0.22580645161290322
+2026,27,Tabasco,27016,Teapa,Noviembre,11,0,0,0,0,0,30,0.0
+2026,27,Tabasco,27016,Teapa,Diciembre,12,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27017,Tenosique,Enero,1,0,0,0,0,0,31,0.0
 2026,27,Tabasco,27017,Tenosique,Febrero,2,0,1,1,1,2,28,0.07142857142857142
 2026,27,Tabasco,27017,Tenosique,Marzo,3,0,0,1,1,1,31,0.03225806451612903
 2026,27,Tabasco,27017,Tenosique,Abril,4,0,0,2,2,2,30,0.06666666666666667
 2026,27,Tabasco,27017,Tenosique,Mayo,5,0,1,4,4,5,31,0.16129032258064516
 2026,27,Tabasco,27017,Tenosique,Junio,6,0,2,1,1,3,30,0.1
+2026,27,Tabasco,27017,Tenosique,Julio,7,0,0,1,1,1,31,0.03225806451612903
+2026,27,Tabasco,27017,Tenosique,Agosto,8,0,1,1,1,2,31,0.06451612903225806
+2026,27,Tabasco,27017,Tenosique,Septiembre,9,0,1,2,2,3,30,0.1
+2026,27,Tabasco,27017,Tenosique,Octubre,10,0,0,0,0,0,31,0.0
+2026,27,Tabasco,27017,Tenosique,Noviembre,11,0,0,0,0,0,30,0.0
+2026,27,Tabasco,27017,Tenosique,Diciembre,12,0,0,0,0,0,31,0.0
