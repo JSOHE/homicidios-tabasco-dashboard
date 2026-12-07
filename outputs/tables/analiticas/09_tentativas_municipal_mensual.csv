@@ -19,10 +19,6 @@
 2026,27,Tabasco,27001,Balancán,9,Septiembre,tentativa_homicidio_doloso,1
 2026,27,Tabasco,27001,Balancán,10,Octubre,tentativa_feminicidio,0
 2026,27,Tabasco,27001,Balancán,10,Octubre,tentativa_homicidio_doloso,0
-2026,27,Tabasco,27001,Balancán,11,Noviembre,tentativa_feminicidio,0
-2026,27,Tabasco,27001,Balancán,11,Noviembre,tentativa_homicidio_doloso,0
-2026,27,Tabasco,27001,Balancán,12,Diciembre,tentativa_feminicidio,0
-2026,27,Tabasco,27001,Balancán,12,Diciembre,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27003,Centla,1,Enero,tentativa_feminicidio,0
 2026,27,Tabasco,27003,Centla,2,Febrero,tentativa_feminicidio,0
 2026,27,Tabasco,27003,Centla,3,Marzo,tentativa_feminicidio,1
@@ -33,8 +29,6 @@
 2026,27,Tabasco,27003,Centla,8,Agosto,tentativa_feminicidio,0
 2026,27,Tabasco,27003,Centla,9,Septiembre,tentativa_feminicidio,0
 2026,27,Tabasco,27003,Centla,10,Octubre,tentativa_feminicidio,0
-2026,27,Tabasco,27003,Centla,11,Noviembre,tentativa_feminicidio,0
-2026,27,Tabasco,27003,Centla,12,Diciembre,tentativa_feminicidio,0
 2026,27,Tabasco,27004,Centro,1,Enero,tentativa_feminicidio,3
 2026,27,Tabasco,27004,Centro,1,Enero,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27004,Centro,2,Febrero,tentativa_feminicidio,1
@@ -55,10 +49,6 @@
 2026,27,Tabasco,27004,Centro,9,Septiembre,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27004,Centro,10,Octubre,tentativa_feminicidio,1
 2026,27,Tabasco,27004,Centro,10,Octubre,tentativa_homicidio_doloso,0
-2026,27,Tabasco,27004,Centro,11,Noviembre,tentativa_feminicidio,0
-2026,27,Tabasco,27004,Centro,11,Noviembre,tentativa_homicidio_doloso,0
-2026,27,Tabasco,27004,Centro,12,Diciembre,tentativa_feminicidio,0
-2026,27,Tabasco,27004,Centro,12,Diciembre,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27005,Comalcalco,1,Enero,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27005,Comalcalco,2,Febrero,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27005,Comalcalco,3,Marzo,tentativa_homicidio_doloso,1
@@ -69,8 +59,6 @@
 2026,27,Tabasco,27005,Comalcalco,8,Agosto,tentativa_homicidio_doloso,1
 2026,27,Tabasco,27005,Comalcalco,9,Septiembre,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27005,Comalcalco,10,Octubre,tentativa_homicidio_doloso,0
-2026,27,Tabasco,27005,Comalcalco,11,Noviembre,tentativa_homicidio_doloso,0
-2026,27,Tabasco,27005,Comalcalco,12,Diciembre,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27006,Cunduacán,1,Enero,tentativa_feminicidio,0
 2026,27,Tabasco,27006,Cunduacán,1,Enero,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27006,Cunduacán,2,Febrero,tentativa_feminicidio,0
@@ -91,10 +79,6 @@
 2026,27,Tabasco,27006,Cunduacán,9,Septiembre,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27006,Cunduacán,10,Octubre,tentativa_feminicidio,0
 2026,27,Tabasco,27006,Cunduacán,10,Octubre,tentativa_homicidio_doloso,0
-2026,27,Tabasco,27006,Cunduacán,11,Noviembre,tentativa_feminicidio,0
-2026,27,Tabasco,27006,Cunduacán,11,Noviembre,tentativa_homicidio_doloso,0
-2026,27,Tabasco,27006,Cunduacán,12,Diciembre,tentativa_feminicidio,0
-2026,27,Tabasco,27006,Cunduacán,12,Diciembre,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27002,Cárdenas,1,Enero,tentativa_feminicidio,0
 2026,27,Tabasco,27002,Cárdenas,1,Enero,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27002,Cárdenas,2,Febrero,tentativa_feminicidio,0
@@ -115,10 +99,6 @@
 2026,27,Tabasco,27002,Cárdenas,9,Septiembre,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27002,Cárdenas,10,Octubre,tentativa_feminicidio,0
 2026,27,Tabasco,27002,Cárdenas,10,Octubre,tentativa_homicidio_doloso,1
-2026,27,Tabasco,27002,Cárdenas,11,Noviembre,tentativa_feminicidio,0
-2026,27,Tabasco,27002,Cárdenas,11,Noviembre,tentativa_homicidio_doloso,0
-2026,27,Tabasco,27002,Cárdenas,12,Diciembre,tentativa_feminicidio,0
-2026,27,Tabasco,27002,Cárdenas,12,Diciembre,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27008,Huimanguillo,1,Enero,tentativa_feminicidio,0
 2026,27,Tabasco,27008,Huimanguillo,1,Enero,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27008,Huimanguillo,2,Febrero,tentativa_feminicidio,0
@@ -139,10 +119,6 @@
 2026,27,Tabasco,27008,Huimanguillo,9,Septiembre,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27008,Huimanguillo,10,Octubre,tentativa_feminicidio,1
 2026,27,Tabasco,27008,Huimanguillo,10,Octubre,tentativa_homicidio_doloso,0
-2026,27,Tabasco,27008,Huimanguillo,11,Noviembre,tentativa_feminicidio,0
-2026,27,Tabasco,27008,Huimanguillo,11,Noviembre,tentativa_homicidio_doloso,0
-2026,27,Tabasco,27008,Huimanguillo,12,Diciembre,tentativa_feminicidio,0
-2026,27,Tabasco,27008,Huimanguillo,12,Diciembre,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27009,Jalapa,1,Enero,tentativa_feminicidio,0
 2026,27,Tabasco,27009,Jalapa,2,Febrero,tentativa_feminicidio,0
 2026,27,Tabasco,27009,Jalapa,3,Marzo,tentativa_feminicidio,0
@@ -153,8 +129,6 @@
 2026,27,Tabasco,27009,Jalapa,8,Agosto,tentativa_feminicidio,1
 2026,27,Tabasco,27009,Jalapa,9,Septiembre,tentativa_feminicidio,0
 2026,27,Tabasco,27009,Jalapa,10,Octubre,tentativa_feminicidio,0
-2026,27,Tabasco,27009,Jalapa,11,Noviembre,tentativa_feminicidio,0
-2026,27,Tabasco,27009,Jalapa,12,Diciembre,tentativa_feminicidio,0
 2026,27,Tabasco,27010,Jalpa de Méndez,1,Enero,tentativa_feminicidio,0
 2026,27,Tabasco,27010,Jalpa de Méndez,1,Enero,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27010,Jalpa de Méndez,2,Febrero,tentativa_feminicidio,0
@@ -175,10 +149,6 @@
 2026,27,Tabasco,27010,Jalpa de Méndez,9,Septiembre,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27010,Jalpa de Méndez,10,Octubre,tentativa_feminicidio,0
 2026,27,Tabasco,27010,Jalpa de Méndez,10,Octubre,tentativa_homicidio_doloso,0
-2026,27,Tabasco,27010,Jalpa de Méndez,11,Noviembre,tentativa_feminicidio,0
-2026,27,Tabasco,27010,Jalpa de Méndez,11,Noviembre,tentativa_homicidio_doloso,0
-2026,27,Tabasco,27010,Jalpa de Méndez,12,Diciembre,tentativa_feminicidio,0
-2026,27,Tabasco,27010,Jalpa de Méndez,12,Diciembre,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27011,Jonuta,1,Enero,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27011,Jonuta,2,Febrero,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27011,Jonuta,3,Marzo,tentativa_homicidio_doloso,0
@@ -189,8 +159,6 @@
 2026,27,Tabasco,27011,Jonuta,8,Agosto,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27011,Jonuta,9,Septiembre,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27011,Jonuta,10,Octubre,tentativa_homicidio_doloso,0
-2026,27,Tabasco,27011,Jonuta,11,Noviembre,tentativa_homicidio_doloso,0
-2026,27,Tabasco,27011,Jonuta,12,Diciembre,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27012,Macuspana,1,Enero,tentativa_feminicidio,1
 2026,27,Tabasco,27012,Macuspana,1,Enero,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27012,Macuspana,2,Febrero,tentativa_feminicidio,1
@@ -211,10 +179,6 @@
 2026,27,Tabasco,27012,Macuspana,9,Septiembre,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27012,Macuspana,10,Octubre,tentativa_feminicidio,1
 2026,27,Tabasco,27012,Macuspana,10,Octubre,tentativa_homicidio_doloso,1
-2026,27,Tabasco,27012,Macuspana,11,Noviembre,tentativa_feminicidio,0
-2026,27,Tabasco,27012,Macuspana,11,Noviembre,tentativa_homicidio_doloso,0
-2026,27,Tabasco,27012,Macuspana,12,Diciembre,tentativa_feminicidio,0
-2026,27,Tabasco,27012,Macuspana,12,Diciembre,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27013,Nacajuca,1,Enero,tentativa_feminicidio,0
 2026,27,Tabasco,27013,Nacajuca,2,Febrero,tentativa_feminicidio,0
 2026,27,Tabasco,27013,Nacajuca,3,Marzo,tentativa_feminicidio,0
@@ -225,8 +189,6 @@
 2026,27,Tabasco,27013,Nacajuca,8,Agosto,tentativa_feminicidio,1
 2026,27,Tabasco,27013,Nacajuca,9,Septiembre,tentativa_feminicidio,0
 2026,27,Tabasco,27013,Nacajuca,10,Octubre,tentativa_feminicidio,0
-2026,27,Tabasco,27013,Nacajuca,11,Noviembre,tentativa_feminicidio,0
-2026,27,Tabasco,27013,Nacajuca,12,Diciembre,tentativa_feminicidio,0
 2026,27,Tabasco,27999,No especificado,1,Enero,tentativa_feminicidio,0
 2026,27,Tabasco,27999,No especificado,1,Enero,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27999,No especificado,2,Febrero,tentativa_feminicidio,0
@@ -247,10 +209,6 @@
 2026,27,Tabasco,27999,No especificado,9,Septiembre,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27999,No especificado,10,Octubre,tentativa_feminicidio,0
 2026,27,Tabasco,27999,No especificado,10,Octubre,tentativa_homicidio_doloso,0
-2026,27,Tabasco,27999,No especificado,11,Noviembre,tentativa_feminicidio,0
-2026,27,Tabasco,27999,No especificado,11,Noviembre,tentativa_homicidio_doloso,0
-2026,27,Tabasco,27999,No especificado,12,Diciembre,tentativa_feminicidio,0
-2026,27,Tabasco,27999,No especificado,12,Diciembre,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27014,Paraíso,1,Enero,tentativa_homicidio_doloso,1
 2026,27,Tabasco,27014,Paraíso,2,Febrero,tentativa_homicidio_doloso,1
 2026,27,Tabasco,27014,Paraíso,3,Marzo,tentativa_homicidio_doloso,0
@@ -261,8 +219,6 @@
 2026,27,Tabasco,27014,Paraíso,8,Agosto,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27014,Paraíso,9,Septiembre,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27014,Paraíso,10,Octubre,tentativa_homicidio_doloso,0
-2026,27,Tabasco,27014,Paraíso,11,Noviembre,tentativa_homicidio_doloso,0
-2026,27,Tabasco,27014,Paraíso,12,Diciembre,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27016,Teapa,1,Enero,tentativa_feminicidio,0
 2026,27,Tabasco,27016,Teapa,1,Enero,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27016,Teapa,2,Febrero,tentativa_feminicidio,0
@@ -283,7 +239,3 @@
 2026,27,Tabasco,27016,Teapa,9,Septiembre,tentativa_homicidio_doloso,0
 2026,27,Tabasco,27016,Teapa,10,Octubre,tentativa_feminicidio,0
 2026,27,Tabasco,27016,Teapa,10,Octubre,tentativa_homicidio_doloso,1
-2026,27,Tabasco,27016,Teapa,11,Noviembre,tentativa_feminicidio,0
-2026,27,Tabasco,27016,Teapa,11,Noviembre,tentativa_homicidio_doloso,0
-2026,27,Tabasco,27016,Teapa,12,Diciembre,tentativa_feminicidio,0
-2026,27,Tabasco,27016,Teapa,12,Diciembre,tentativa_homicidio_doloso,0

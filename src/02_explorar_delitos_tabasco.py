@@ -13,7 +13,9 @@
 
 from pathlib import Path
 import pandas as pd
-from config_actualizacion import detectar_meses_disponibles, seleccionar_csv_municipal_mas_reciente
+from monitor_tendencias import meses_del_archivo
+
+from config_actualizacion import detectar_meses_disponibles, leer_csv_robusto, normalizar_columnas_sesnsp, seleccionar_csv_municipal_mas_reciente
 
 
 # ------------------------------------------------------------
@@ -67,9 +69,10 @@ archivo_datos = seleccionar_csv_municipal_mas_reciente(
 print("Archivo que voy a leer:")
 print(archivo_datos)
 
-df = pd.read_csv(archivo_datos, encoding="latin-1")
+df = leer_csv_robusto(archivo_datos)
+df = normalizar_columnas_sesnsp(df)
 
-meses_disponibles = detectar_meses_disponibles(df)
+meses_disponibles = meses_del_archivo(archivo_datos, df)
 print("\nMeses disponibles detectados:")
 print(meses_disponibles)
 

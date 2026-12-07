@@ -5,6 +5,7 @@ import subprocess
 import sys
 
 import pandas as pd
+from monitor_tendencias import meses_del_archivo
 
 from config_actualizacion import (
     detectar_meses_disponibles,
@@ -24,6 +25,7 @@ SCRIPTS = [
     SRC_DIR / "02_explorar_delitos_tabasco.py",
     SRC_DIR / "03_calcular_homicidio_feminicidio_municipal.py",
     SRC_DIR / "08_analisis_nacional_entidades.py",
+    SRC_DIR / "monitor_tendencias.py",
     SRC_DIR / "04_graficas_significativas_tabasco.py",
     SRC_DIR / "05_reporte_excel_tabasco.py",
 ]
@@ -114,7 +116,7 @@ def main() -> None:
     )
 
     df = leer_csv_robusto(archivo)
-    meses = detectar_meses_disponibles(df)
+    meses = meses_del_archivo(archivo, df)
     ultimo_mes = meses[-1]
 
     print("Archivo mensual seleccionado automáticamente:")

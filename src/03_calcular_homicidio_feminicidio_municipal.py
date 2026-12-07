@@ -41,7 +41,9 @@ import re
 import calendar
 
 import pandas as pd
-from config_actualizacion import seleccionar_csv_municipal_mas_reciente
+from monitor_tendencias import meses_del_archivo
+
+from config_actualizacion import normalizar_columnas_sesnsp, seleccionar_csv_municipal_mas_reciente
 
 
 # ------------------------------------------------------------
@@ -165,6 +167,7 @@ print(archivo_datos)
 # ------------------------------------------------------------
 
 df = leer_csv_robusto(archivo_datos)
+df = normalizar_columnas_sesnsp(df)
 
 print("\nDimensiones de la base original:")
 print(df.shape)
@@ -181,12 +184,7 @@ print(df.columns.tolist())
 # También se detectan automáticamente los meses con datos.
 # Esta parte detecta automáticamente qué meses tienen algún dato no vacío.
 
-meses_disponibles = []
-
-for mes in MESES:
-    if mes in df.columns:
-        if df[mes].notna().any():
-            meses_disponibles.append(mes)
+meses_disponibles = meses_del_archivo(archivo_datos, df)
 
 print("\nMeses disponibles detectados:")
 print(meses_disponibles)

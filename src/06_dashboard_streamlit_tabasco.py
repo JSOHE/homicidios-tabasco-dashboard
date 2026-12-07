@@ -30,6 +30,7 @@ import matplotlib.pyplot as plt
 import matplotlib.patheffects as path_effects
 import plotly.express as px
 import plotly.graph_objects as go
+from monitor_tendencias import corte_publicado, poblacion_valida, render_resumen, render_tendencias
 
 
 # ------------------------------------------------------------
@@ -488,7 +489,7 @@ municipios_geo_df = pd.DataFrame(municipios_geo).drop_duplicates()
 # 8. Título principal
 # ------------------------------------------------------------
 
-st.title("📊 Dashboard de Homicidios y Feminicidio en Tabasco")
+st.title("Monitor de incidencia delictiva | Tabasco")
 
 st.caption(
     "Fuente principal: SESNSP/RNID. "
@@ -518,6 +519,8 @@ meses_disponibles = (
     .sort_values("Mes_num")
 )
 
+corte_monitor = corte_publicado(nacional_entidades)
+meses_disponibles = meses_disponibles[meses_disponibles["Mes_num"] <= corte_monitor].copy()
 lista_meses = meses_disponibles["Mes"].tolist()
 
 meses_seleccionados = st.sidebar.multiselect(
@@ -539,9 +542,9 @@ municipios_seleccionados = st.sidebar.multiselect(
 indicador_seleccionado = st.sidebar.selectbox(
     "Indicador principal",
     options=[
+        "homicidio_doloso",
         "total_homicidios_y_feminicidio",
         "total_intencional",
-        "homicidio_doloso",
         "homicidio_culposo",
         "feminicidio",
     ],
@@ -552,7 +555,7 @@ st.sidebar.markdown("---")
 
 mostrar_tablas = st.sidebar.checkbox(
     "Mostrar tablas debajo de las gráficas",
-    value=True,
+    value=False,
 )
 
 top_n = st.sidebar.slider(
@@ -651,47 +654,21 @@ else:
 # 12. Tarjetas resumen
 # ------------------------------------------------------------
 
-col1, col2, col3, col4, col5 = st.columns(5)
-
-col1.metric("Total amplio", formatear_numero(total_amplio))
-col2.metric("Total intencional", formatear_numero(total_intencional))
-col3.metric("Homicidio culposo", formatear_numero(total_culposo))
-col4.metric("Feminicidio", formatear_numero(total_feminicidio))
-col5.metric("Promedio diario", formatear_decimal(promedio_diario_periodo))
-
-st.info(
-    "Municipio con mayor valor en el indicador seleccionado: "
-    f"**{municipio_top}** ({formatear_numero(valor_top)} víctimas)."
-)
-
-
 # ------------------------------------------------------------
 # 13. Crear pestañas
 # ------------------------------------------------------------
 
-(
-    tab_resumen,
-    tab_estado,
-    tab_municipios,
-    tab_mapa,
-    tab_heatmap,
-    tab_modalidad,
-    tab_perfil,
-    tab_tentativas,
-    tab_reporte,
-) = st.tabs(
-    [
-        "Resumen",
-        "Estado",
-        "Municipios",
-        "Mapa",
-        "Heatmap",
-        "Modalidad",
-        "Sexo y edad",
-        "Tentativas",
-        "Reporte",
-    ]
+tab_resumen, tab_homicidio, tab_tendencias, tab_territorial = st.tabs(
+    ["Resumen", "Homicidio doloso", "Tendencias", "Análisis territorial"]
 )
+with tab_homicidio:
+    tab_estado, tab_modalidad, tab_perfil, tab_tentativas, tab_reporte = st.tabs(
+        ["Evolución estatal", "Modalidad", "Sexo y edad", "Tentativas", "Reporte"]
+    )
+with tab_territorial:
+    tab_municipios, tab_mapa, tab_heatmap = st.tabs(["Municipios", "Mapa", "Heatmap"])
+with tab_tendencias:
+    render_tendencias(estatal_mensual, corte_monitor, TABLES_DIR)
 
 
 # ------------------------------------------------------------
@@ -699,51 +676,52 @@ st.info(
 # ------------------------------------------------------------
 
 with tab_resumen:
-    st.subheader("Resumen ejecutivo")
+    render_resumen(estatal_mensual, corte_monitor)
+    with st.expander("Indicadores complementarios y definiciones"):
 
-    st.markdown(
-        """
-        **Definiciones usadas en el tablero:**
+        st.markdown(
+            """
+            **Definiciones usadas en el tablero:**
 
-        - **Total amplio:** homicidio doloso + homicidio culposo + feminicidio.
-        - **Total intencional:** homicidio doloso + feminicidio.
-        - **Promedio diario:** total amplio dividido entre los días del periodo.
-        - **Tentativas:** se analizan aparte.
-        - **No especificado:** se conserva en tablas y totales,
-          pero no se pinta en mapas.
-        """
-    )
+            - **Total amplio:** homicidio doloso + homicidio culposo + feminicidio.
+            - **Total intencional:** homicidio doloso + feminicidio.
+            - **Promedio diario:** total amplio dividido entre los días del periodo.
+            - **Tentativas:** se analizan aparte.
+            - **No especificado:** se conserva en tablas y totales,
+              pero no se pinta en mapas.
+            """
+        )
 
-    resumen_df = pd.DataFrame(
-        {
-            "Indicador": [
-                "Homicidio doloso",
-                "Homicidio culposo",
-                "Feminicidio",
-                "Total intencional",
-                "Total amplio",
-                "Días del periodo seleccionado",
-                "Promedio diario del periodo",
-                "Municipio principal",
-            ],
-            "Valor": [
-                total_doloso,
-                total_culposo,
-                total_feminicidio,
-                total_intencional,
-                total_amplio,
-                dias_periodo,
-                round(promedio_diario_periodo, 2),
-                municipio_top,
-            ],
-        }
-    )
+        resumen_df = pd.DataFrame(
+            {
+                "Indicador": [
+                    "Homicidio doloso",
+                    "Homicidio culposo",
+                    "Feminicidio",
+                    "Total intencional",
+                    "Total amplio",
+                    "Días del periodo seleccionado",
+                    "Promedio diario del periodo",
+                    "Municipio principal",
+                ],
+                "Valor": [
+                    total_doloso,
+                    total_culposo,
+                    total_feminicidio,
+                    total_intencional,
+                    total_amplio,
+                    dias_periodo,
+                    round(promedio_diario_periodo, 2),
+                    municipio_top,
+                ],
+            }
+        )
 
-    st.dataframe(
-        resumen_df,
-        use_container_width=True,
-        hide_index=True,
-    )
+        st.dataframe(
+            resumen_df,
+            use_container_width=True,
+            hide_index=True,
+        )
 
 
     st.markdown("### Homicidio doloso nacional por entidad federativa")
@@ -874,93 +852,96 @@ with tab_resumen:
 
         guardar_figura_streamlit(fig)
 
-        st.markdown(
-            "### Tasa de homicidio doloso por entidad federativa "
-            "por cada 100 mil habitantes"
-        )
-
-        tasa_plot = nacional_entidades.sort_values(
-            "tasa_100k",
-            ascending=False,
-        ).reset_index(drop=True)
-
-        promedio_tasa = tasa_plot["promedio_nacional_tasa"].iloc[0]
-
-        if not tabasco_nacional.empty:
-            fila_tabasco = tabasco_nacional.iloc[0]
-            st.info(
-                "Tabasco registra "
-                f"**{fila_tabasco['total_homicidio_doloso']:.0f}** "
-                "víctimas de homicidio doloso en el periodo, con una tasa "
-                f"de **{fila_tabasco['tasa_100k']:.2f} por cada 100 mil "
-                "habitantes**. "
-                f"Posición nacional por tasa: "
-                f"**{int(fila_tabasco['posicion_tasa'])}**."
+        if poblacion_valida(nacional_entidades):
+            st.markdown(
+                "### Tasa de homicidio doloso por entidad federativa "
+                "por cada 100 mil habitantes"
             )
 
-        fig, ax = plt.subplots(figsize=(14, 6))
+            tasa_plot = nacional_entidades.sort_values(
+                "tasa_100k",
+                ascending=False,
+            ).reset_index(drop=True)
 
-        colores_tasa = [
-            "#1B4D4A" if entidad == "Tabasco" else "#6B1236"
-            for entidad in tasa_plot["Entidad"]
-        ]
+            promedio_tasa = tasa_plot["promedio_nacional_tasa"].iloc[0]
 
-        barras_tasa = ax.bar(
-            tasa_plot["Entidad"],
-            tasa_plot["tasa_100k"],
-            color=colores_tasa,
-        )
+            if not tabasco_nacional.empty:
+                fila_tabasco = tabasco_nacional.iloc[0]
+                st.info(
+                    "Tabasco registra "
+                    f"**{fila_tabasco['total_homicidio_doloso']:.0f}** "
+                    "víctimas de homicidio doloso en el periodo, con una tasa "
+                    f"de **{fila_tabasco['tasa_100k']:.2f} por cada 100 mil "
+                    "habitantes**. "
+                    f"Posición nacional por tasa: "
+                    f"**{int(fila_tabasco['posicion_tasa'])}**."
+                )
 
-        ax.axhline(
-            promedio_tasa,
-            linestyle="--",
-            linewidth=1,
-            color="#B58F2A",
-        )
+            fig, ax = plt.subplots(figsize=(14, 6))
 
-        ax.text(
-            len(tasa_plot) - 1,
-            promedio_tasa,
-            f" Prom. nacional: {promedio_tasa:.2f}",
-            va="bottom",
-            ha="right",
-            fontsize=10,
-            fontweight="bold",
-            color="#8A6D1D",
-        )
+            colores_tasa = [
+                "#1B4D4A" if entidad == "Tabasco" else "#6B1236"
+                for entidad in tasa_plot["Entidad"]
+            ]
 
-        for barra, tasa in zip(
-            barras_tasa,
-            tasa_plot["tasa_100k"],
-        ):
+            barras_tasa = ax.bar(
+                tasa_plot["Entidad"],
+                tasa_plot["tasa_100k"],
+                color=colores_tasa,
+            )
+
+            ax.axhline(
+                promedio_tasa,
+                linestyle="--",
+                linewidth=1,
+                color="#B58F2A",
+            )
+
             ax.text(
-                barra.get_x() + barra.get_width() / 2,
-                barra.get_height(),
-                f"{tasa:.2f}",
-                ha="center",
+                len(tasa_plot) - 1,
+                promedio_tasa,
+                f" Tasa nacional: {promedio_tasa:.2f}",
                 va="bottom",
-                fontsize=8,
-                rotation=90,
+                ha="right",
+                fontsize=10,
+                fontweight="bold",
+                color="#8A6D1D",
             )
 
-        ax.set_title(
-            "Tasa de homicidio doloso por entidad federativa "
-            f"— {periodo_nacional}"
-        )
-        ax.set_ylabel("Víctimas por cada 100 mil habitantes")
-        ax.set_xlabel("")
-        ax.tick_params(axis="x", rotation=90)
-        ax.grid(axis="y", alpha=0.25)
+            for barra, tasa in zip(
+                barras_tasa,
+                tasa_plot["tasa_100k"],
+            ):
+                ax.text(
+                    barra.get_x() + barra.get_width() / 2,
+                    barra.get_height(),
+                    f"{tasa:.2f}",
+                    ha="center",
+                    va="bottom",
+                    fontsize=8,
+                    rotation=90,
+                )
 
-        guardar_figura_streamlit(fig)
-
-        if mostrar_tablas:
-            st.markdown("### Tabla nacional por entidad federativa")
-            st.dataframe(
-                nacional_entidades,
-                use_container_width=True,
-                hide_index=True,
+            ax.set_title(
+                "Tasa de homicidio doloso por entidad federativa "
+                f"— {periodo_nacional}"
             )
+            ax.set_ylabel("Víctimas por cada 100 mil habitantes")
+            ax.set_xlabel("")
+            ax.tick_params(axis="x", rotation=90)
+            ax.grid(axis="y", alpha=0.25)
+
+            guardar_figura_streamlit(fig)
+
+            if mostrar_tablas:
+                st.markdown("### Tabla nacional por entidad federativa")
+                st.dataframe(
+                    nacional_entidades,
+                    use_container_width=True,
+                    hide_index=True,
+                )
+        else:
+            st.warning("Tasas por 100 mil habitantes pendientes de recalcular: los denominadores CONAPO actuales no son poblaciones estatales totales plausibles.")
 
     if mostrar_tablas:
         st.markdown("### Ranking filtrado")

@@ -133,14 +133,16 @@ def detectar_meses_disponibles(df: pd.DataFrame) -> list[str]:
         if mes not in df.columns:
             continue
 
-        valores = pd.to_numeric(df[mes], errors="coerce")
+        valores = pd.to_numeric(df[mes], errors="coerce").fillna(0)
 
-        if valores.notna().any():
+        # Un mes se considera disponible solo si la suma nacional es mayor a cero.
+        # Esto evita que septiembre-diciembre se activen cuando vienen con ceros.
+        if valores.sum() > 0:
             meses.append(mes)
 
     if not meses:
         raise ValueError(
-            "El archivo no contiene información numérica en ninguna "
+            "El archivo no contiene información numérica positiva en ninguna "
             "columna mensual."
         )
 
@@ -164,3 +166,63 @@ def leer_csv_robusto(path: Path) -> pd.DataFrame:
         "No fue posible leer el CSV. Codificaciones probadas:\n"
         + "\n".join(errors)
     )
+
+
+def normalizar_columnas_sesnsp(df: pd.DataFrame) -> pd.DataFrame:
+    """
+    Homologa nombres de columnas del SESNSP/RNID cuando cambian acentos,
+    mayúsculas, espacios o variantes como Anio/Año.
+    """
+    df = df.copy()
+
+    def limpiar_columna(columna: str) -> str:
+        valor = str(columna).strip()
+        valor = unicodedata.normalize("NFKD", valor)
+        valor = "".join(
+            c for c in valor
+            if not unicodedata.combining(c)
+        )
+        valor = valor.lower()
+        valor = re.sub(r"\s+", " ", valor)
+        return valor
+
+    mapa_alias = {
+        "ano": "Año",
+        "anio": "Año",
+        "año": "Año",
+        "clave ent": "Clave_Ent",
+        "clave_ent": "Clave_Ent",
+        "entidad": "Entidad",
+        "cve. municipio": "Cve. Municipio",
+        "cve municipio": "Cve. Municipio",
+        "municipio": "Municipio",
+        "bien juridico afectado": "Bien jurídico afectado",
+        "bien jurídico afectado": "Bien jurídico afectado",
+        "tipo de delito": "Tipo de delito",
+        "subtipo de delito": "Subtipo de delito",
+        "modalidad": "Modalidad",
+        "sexo": "Sexo",
+        "rango de edad": "Rango de edad",
+        "enero": "Enero",
+        "febrero": "Febrero",
+        "marzo": "Marzo",
+        "abril": "Abril",
+        "mayo": "Mayo",
+        "junio": "Junio",
+        "julio": "Julio",
+        "agosto": "Agosto",
+        "septiembre": "Septiembre",
+        "setiembre": "Septiembre",
+        "octubre": "Octubre",
+        "noviembre": "Noviembre",
+        "diciembre": "Diciembre",
+    }
+
+    nuevos_nombres = {}
+
+    for columna in df.columns:
+        clave = limpiar_columna(columna)
+        if clave in mapa_alias:
+            nuevos_nombres[columna] = mapa_alias[clave]
+
+    return df.rename(columns=nuevos_nombres)

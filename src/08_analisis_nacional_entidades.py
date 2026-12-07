@@ -5,10 +5,12 @@ import re
 import unicodedata
 
 import pandas as pd
+from monitor_tendencias import meses_del_archivo
 
 from config_actualizacion import (
     detectar_meses_disponibles,
     leer_csv_robusto,
+    normalizar_columnas_sesnsp,
     seleccionar_csv_municipal_mas_reciente,
 )
 
@@ -213,7 +215,6 @@ def preparar_poblacion_2026(entidades_sesnsp: pd.Series) -> pd.DataFrame:
             "ambos",
             "ambos sexos",
             "hombres y mujeres",
-            "0",
         }
 
         if sexo_norm.isin(valores_total).any():
@@ -227,7 +228,6 @@ def preparar_poblacion_2026(entidades_sesnsp: pd.Series) -> pd.DataFrame:
             "total",
             "todas",
             "todas las edades",
-            "0",
         }
 
         if edad_norm.isin(valores_total_edad).any():
@@ -283,8 +283,9 @@ def calcular_homicidio_doloso_nacional() -> pd.DataFrame:
     print(archivo)
 
     df = leer_csv_robusto(archivo)
+    df = normalizar_columnas_sesnsp(df)
 
-    meses_disponibles = detectar_meses_disponibles(df)
+    meses_disponibles = meses_del_archivo(archivo, df)
 
     print("\\nMeses detectados:")
     print(meses_disponibles)
@@ -346,7 +347,7 @@ def calcular_homicidio_doloso_nacional() -> pd.DataFrame:
     )
 
     n_entidades_50 = int(
-        (entidad["porcentaje_acumulado"] < 50).sum() + 1
+        (entidad["total_homicidio_doloso"].cumsum() * 2 <= total_nacional).sum() + 1
     )
 
     casos_top_50 = entidad.loc[
@@ -376,6 +377,10 @@ def calcular_homicidio_doloso_nacional() -> pd.DataFrame:
         how="left",
     )
 
+    from monitor_tendencias import poblacion_valida
+    if not poblacion_valida(entidad):
+        raise ValueError("La población CONAPO no corresponde a totales estatales plausibles. No publiques las tasas; verifica edades y sexos.")
+
     entidad["tasa_100k"] = (
         entidad["total_homicidio_doloso"]
         / entidad["poblacion_conapo_2026"]
@@ -383,7 +388,7 @@ def calcular_homicidio_doloso_nacional() -> pd.DataFrame:
     )
 
     promedio_total = entidad["total_homicidio_doloso"].mean()
-    promedio_tasa = entidad["tasa_100k"].mean()
+    promedio_tasa = total_nacional / entidad["poblacion_conapo_2026"].sum() * 100000
 
     entidad["promedio_nacional_total"] = promedio_total
     entidad["promedio_nacional_tasa"] = promedio_tasa
